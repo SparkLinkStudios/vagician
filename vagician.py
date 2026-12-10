@@ -52,7 +52,7 @@ VIEWSNAP_M_YAW = F32(0.022)
 VIEWSNAP_CLICK_COUNTS = (1, 3, 5)
 YAW_OFFSETS = (0, 90, 180, 270)
 
-VAG_CHECKER_EXE = "./Monocle-master/monocle_lib/build/vag_checker.exe"
+VAG_CHECKER_EXE = "./vag_checker.exe"
 
 
 
