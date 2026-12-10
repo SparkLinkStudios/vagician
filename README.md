@@ -3,6 +3,8 @@ A tool for finding the required viewsnap angle to trigger VAG in Portal 1 engine
 
 VAGician finds the exact viewsnap angle that will trigger a Vertical Angle Glitch in Portal 1
 
+You will also need the compiled version of UncraftableName's Monocle, present as vag_checker.exe
+
 **Initial conditions**
 
 `player_startpos` is your starting position (something repeatable, like pressed against a wall or having done a QCE)
